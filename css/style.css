@@ -400,7 +400,7 @@ h2 { font-size:21px; font-weight:700; }
 }
 #tb-user-btn { opacity:.7; transition:opacity .15s; }
 #tb-user-btn:active { opacity:1; }
-.topbar-title { color:#fff; font-size:var(--fs-lg); font-weight:700; }
+.topbar-title { color:#fff; font-size:var(--fs-lg); font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .topbar-sub   { color:rgba(255,255,255,.38); font-size:var(--fs-xs); margin-top:2px; }
 
 /* 음성바 */
